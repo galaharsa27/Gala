@@ -95,7 +95,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <AnalyticsScript />
         {children}
-      </body>
+      <script async src="https://app.nostravas.com/track.js?s=galaharsa.com"></script></body>
     </html>
   );
 }
